@@ -16,7 +16,7 @@
 * **Ability to disable players from mining blocks below a configurable light level.**
 * **Ability to change the configuration on the go with /fd toggle**
 
-#Pages
+##Pages
 [Commands](https://github.com/SeeD419/FoundDiamonds/wiki/Commands)
 
 [Permissions](https://github.com/SeeD419/FoundDiamonds/wiki/Permissions)
