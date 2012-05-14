@@ -1,7 +1,7 @@
 ###Supports PermissionsBukkit, GroupManager, PEX, and bpermissions.
 
 
-* **fd.*                   - Gives access to all FD commands**
+* fd.*                   - Gives access to all FD commands
     * **fd.broadcast - Sends broadcast to players with this permission**
     * **fd.trap      - Allows users to manage FD traps**
     * **fd.monitor   - Monitors light level of players with this permission**
