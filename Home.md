@@ -17,6 +17,6 @@
 * **Ability to change the configuration on the go with /fd toggle**
 
 ##Pages
-[Commands](https://github.com/SeeD419/FoundDiamonds/wiki/Commands)
+* [Commands](https://github.com/SeeD419/FoundDiamonds/wiki/Commands)
 
-[Permissions](https://github.com/SeeD419/FoundDiamonds/wiki/Permissions)
+* [Permissions](https://github.com/SeeD419/FoundDiamonds/wiki/Permissions)
