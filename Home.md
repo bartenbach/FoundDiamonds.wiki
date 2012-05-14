@@ -21,4 +21,4 @@
 
 * [Permissions](https://github.com/SeeD419/FoundDiamonds/wiki/Permissions)
 
-* [Configuration File](https://github.com/SeeD419/FoundDiamonds/wiki/ConfigurationFile)
+* [Configuration File](https://github.com/SeeD419/FoundDiamonds/wiki/Configuration-File)
