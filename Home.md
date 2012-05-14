@@ -3,10 +3,10 @@
 
 --------------
 
-####Forum thread: [@bukkit.org]()
+###Forum thread: [@bukkit.org]()
 
 
-#Features
+##Features
 * **Server-wide broadcasts when players find ores**
 * **Server-wide rewards when a player finds diamonds!**
 * **Ability to set traps to catch x-ray users or griefers**
