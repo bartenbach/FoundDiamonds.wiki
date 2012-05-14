@@ -15,3 +15,6 @@
 * **Flexible Permissions - plugin can use OPS.txt or not...you decide**
 * **Ability to disable players from mining blocks below a configurable light level.**
 * **Ability to change the configuration on the go with /fd toggle**
+
+#Pages
+[Commands](https://github.com/SeeD419/FoundDiamonds/wiki/Commands)
