@@ -18,3 +18,4 @@
 
 #Pages
 [Commands](https://github.com/SeeD419/FoundDiamonds/wiki/Commands)
+[Permissions](https://github.com/SeeD419/FoundDiamonds/wiki/Permissions)
