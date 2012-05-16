@@ -46,7 +46,7 @@ AIR, STONE, GRASS, DIRT, COBBLESTONE, WOOD, SAPLING, BEDROCK, WATER, STATIONARY 
 ###Start monitoring the light level of iron ore
 `/fd light add iron ore`
 
-###Fire admin messages when lapis blocks are broken, and show the ore in pink
+###Fire admin messages when lapis blocks are broken, and show the block in pink
 `/fd admin add lapis ore:pink`
 
 ###Set a trap using diamond blocks
