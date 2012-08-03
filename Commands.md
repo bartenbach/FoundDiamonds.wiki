@@ -33,7 +33,10 @@ AIR, STONE, GRASS, DIRT, COBBLESTONE, WOOD, SAPLING, BEDROCK, WATER, STATIONARY 
 ###Start broadcasting obsidian in pink 
 `/fd bc add obsidian,pink`
 
-*Note that a colon separates the block from the color.  Custom colors need to be done like this.*  `block,color` or optionally use the id `block,color:id`
+*Note that a comma separates the block from the color.  Custom colors need to be done like this.*  `block,color`
+
+###Start broadcasting a block with a secondary data value (green wool in green)
+`/fd bc add 35:5,green`
 
 ###Start broadcasting mobspawners, but this time I don't care what color it is
 `/fd bc add mob spawner`
