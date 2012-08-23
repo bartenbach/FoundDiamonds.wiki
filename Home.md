@@ -3,7 +3,7 @@
 
 --------------
 
-###Forum thread: [@bukkit.org]()
+###Forum thread: [@dev.bukkit.org](http://dev.bukkit.org/server-mods/founddiamonds/)
 
 
 ##Features
