@@ -53,6 +53,9 @@ AIR, STONE, GRASS, DIRT, COBBLESTONE, WOOD, SAPLING, BEDROCK, WATER, STATIONARY 
 ###Set a trap using diamond blocks
 `/fd trap diamond block`
 
+###Set a trap using emerald ore 5 blocks below you
+`/fd trap emerald ore 5`
+
 ----
 
 *If you have trouble understanding any of these commands still, let seed419 know.*
