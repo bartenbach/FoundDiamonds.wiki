@@ -1,4 +1,4 @@
-####Most of these options are pretty self explanatory.  If you have trouble understanding what any of these options do, please make a comment and I can make this area more clear.  I've tried to make the configuration file as clear as possible by default.
+####Most of these options are pretty self explanatory.  If you have trouble understanding what any of these options do, please make a comment and I can make this area more clear.  I've tried to make the configuration file as clear as possible by default.  As painful as configuring new and unknown plugins can be, most of these options can be changed with in-game commands (check the command page).  The defaults will be a good start, so just try them out and then fine tune the settings later.
     Found Diamonds Configuration:
       Main:
         Disable in creative mode: true
@@ -10,17 +10,19 @@
       Traps:  //Traps are blocks you set using /fd trap
         Kick players on trap break: true
         Ban players on trap break: false
-        Admin alerts on all trap breaks: false
-        Kick message: You broke a FoundDiamonds trap block.
+        Kick message: You triggered trap block.
       Awards:
         Items:
           Random items for finding diamonds: false
+          Award all players: true
           Percent of time items are given: 25
+          Maximum number or items to give: 3
           Random Item 1: 265
           Random Item 2: 263
           Random Item 3: 340
         Spells:
           Random spells for finding diamonds: true
+          Award all players: true
           Spell strength (1-5): 3     // 5 is actually incredibly potent.
           Percent of time spells are casted: 100
           Messages:   //These are the messages that are broadcast when players get spells.
@@ -35,8 +37,8 @@
       Broadcasts:
         Broadcasted Blocks:
         Options:
-          Message: "@Prefix@ @Player@ found @Number@ @BlockName@"
-          Use player nicknames: false
+          Message: "@Player@ found @Number@ @BlockName@"  //@Prefix@ can be used for the [FD] prefix
+          Use player nicknames: true
           Use classic ore colors for ores: true  //Only set this to false if you are using custom color formatting and don't want the ore colors to be different
       Logging: //These options affect what's logged in log.txt
         Trap breaks: true
@@ -47,5 +49,15 @@
       Admin Messages:
         Admin Message Blocks: (This list will be empty until something is added to it.)
         - diamond ore  //Heres an example of diamond ore sending admin messages.  /fd admin add diamond ore
+      MySQL:
+        Enabled: false
+        Username: root
+        Password: bacon
+        DatabaseName: minecraft
+        URL: localhost
+        Port: 3306
+        Prefix: fd
       Debug:
         Enabled: false  //Use debug mode to output more info to the console if you're having problems.
+      Metrics:
+        Enabled: true  //Collects information about who uses the plugin and such
