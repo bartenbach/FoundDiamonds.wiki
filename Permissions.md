@@ -29,3 +29,5 @@
 * **Mod** `fd.trap, fd.admin` *Lets moderators set traps, and see admin messages*
 
 * **Vip** `fd.broadcast, fd.monitor` *Shows Vip players broadcasts, and monitors their light levels to prevent cheating*
+
+(This assumes group inheritance)
