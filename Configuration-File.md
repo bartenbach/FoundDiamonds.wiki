@@ -1,6 +1,6 @@
 ####Most of these options are pretty self explanatory.  If you have trouble understanding what any of these options do, please make a comment and I can make this area more clear.  I've tried to make the configuration file as clear as possible by default.  
 
-###As painful as configuring new and unknown plugins can be, most of these options can be changed with in-game commands (check the command page).  The defaults will be a good start, so just try them out and then fine tune the settings later.
+#####As painful as configuring new and unknown plugins can be, most of these options can be changed with in-game commands (check the command page).  The defaults will be a good start, so just try them out and then fine tune the settings later.
     Found Diamonds Configuration:
       Main:
         Disable in creative mode: true
