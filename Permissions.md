@@ -4,7 +4,7 @@
 * **fd.*                   - Gives access to all FD commands**
     * **fd.broadcast - Sends broadcast to players with this permission**
     * **fd.trap      - Allows users to set, remove, and manage FD trap blocks**
-    * **fd.monitor   - Monitors light level of players with this permission**
+    * **fd.monitor   - Monitors these players for admin messages and light level**
     * **fd.manage.*  - Allows full management permissions**
         * **fd.manage.admin.*      - Allows management of all admin message blocks**
             * **fd.manage.admin.add         - Allows adding of admin message blocks**
