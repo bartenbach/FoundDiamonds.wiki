@@ -24,7 +24,7 @@
         * **fd.manage.world        - Allows edit FD enabled worlds in game**
 
 ##More information than you needed?  Here's a simple suggested permissions setup:
-* **Admin** `fd.*` *This gives the admins access to all commands without restriction*
+* **Admin** `fd.*` or OP *This gives the admins access to all commands without restriction*
 
 * **Mod** `fd.trap, fd.admin` *Lets moderators set traps, and see admin messages*
 
