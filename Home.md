@@ -3,13 +3,13 @@
 
 --------------
 
-###Forum thread: [@dev.bukkit.org](http://dev.bukkit.org/server-mods/founddiamonds/)
+###Web page: [@dev.bukkit.org](http://dev.bukkit.org/server-mods/founddiamonds/)
 
 
 ##Features
-* **Server-wide broadcasts when players find ores**
-* **Server-wide rewards when a player finds diamonds!**
-* **Ability to set traps to catch x-ray users or griefers**
+* **Broadcasts when players find certain blocks**
+* **Award players when a someone finds diamonds**
+* **Ability to set traps to catch potential x-ray users or griefers**
 * **Configurable logging options**
 * **Admin message functionality so that only administrators or moderators receive alerts**
 * **Flexible Permissions - plugin can use OPS.txt or not...you decide**
