@@ -5,16 +5,17 @@
 
 ###Forum thread: [@bukkit.org]()
 
-    /fd         - Shows the main menu
-    /fd admin   - Manage admin message blocks
-    /fd bc      - Manage broadcasted blocks
-    /fd light   - Manage light-monitored blocks
-    /fd trap    - Sets a trap for griefers or modders
-    /fd toggle  - Toggle any field in the configuration.
-    /fd config  - Show the current configuration.
-    /fd world   - Manage FD enabled worlds from in game, or at the console.
-    /fd reload  - Reload the configuration if you've made external changes
-    /fd version - Show your plugin version
+    /fd              - Shows the main menu
+    /fd admin        - Manage admin message blocks
+    /fd bc           - Manage broadcasted blocks
+    /fd clearplaced  - Forgets blocks you placed so you can test things easier.
+    /fd light        - Manage light-monitored blocks
+    /fd trap         - Sets a trap for griefers or modders
+    /fd toggle       - Toggle any field in the configuration.
+    /fd config       - Show the current configuration.
+    /fd world        - Manage FD enabled worlds from in game, or at the console.
+    /fd reload       - Reload the configuration if you've made external changes
+    /fd version      - Show your plugin version
 
 ##Supported Color Names
 **See my other plugin [ChatColors](http://forums.bukkit.org/threads/chat-chatcolors-v1-4-chat-color-reference-1-2-3-r0-3.41971/) for supported color names in bukkit.**  
@@ -35,8 +36,8 @@ AIR, STONE, GRASS, DIRT, COBBLESTONE, WOOD, SAPLING, BEDROCK, WATER, STATIONARY 
 
 *Note that a comma separates the block from the color.  Custom colors need to be done like this.*  `block,color`
 
-###Start broadcasting a block with a secondary data value (green wool in green)
-`/fd bc add 35:5,green`
+###Start broadcasting a block using it's item id
+`/fd bc add 35,green`
 
 ###Start broadcasting mobspawners, but this time I don't care what color it is
 `/fd bc add mob spawner`
@@ -50,11 +51,14 @@ AIR, STONE, GRASS, DIRT, COBBLESTONE, WOOD, SAPLING, BEDROCK, WATER, STATIONARY 
 ###Fire admin messages when lapis blocks are broken, and show the block in pink
 `/fd admin add lapis ore,pink`
 
-###Set a trap using diamond blocks
-`/fd trap diamond block`
+###Set the classic trap - Diamond, right below your feet.
+`/fd trap`
 
-###Set a trap using emerald ore 5 blocks below you
-`/fd trap emerald ore 5`
+###Set a trap using emerald ore
+`/fd trap emerald ore`
+
+###Set a trap using diamond blocks 5 blocks below you
+`/fd trap diamond block 5`
 
 ----
 
