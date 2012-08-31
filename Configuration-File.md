@@ -6,7 +6,9 @@
         Disable in creative mode: true
         Give OPs all permissions: true
       Light Level:
+        Send violation admin messages: false
         Minimum amount of light required to mine blocks: 10%
+        Silent Mode: true  //Doesn't send a message to violators or prevent them from mining.
         Monitored Blocks:  //Blocks that have their light levels monitored go here.
         - diamond ore   //An example of making sure diamond blocks aren't mined in lower light than 10%
       Traps:  //Traps are blocks you set using /fd trap
@@ -50,7 +52,7 @@
       Enabled Worlds: (This will populate based upon your worlds)
       Admin Messages:
         Admin Message Blocks: (This list will be empty until something is added to it.)
-        - diamond ore  //Heres an example of diamond ore sending admin messages.  /fd admin add diamond ore
+        - diamond ore,aqua  //Heres an example of diamond ore sending admin messages.  /fd admin add diamond ore
       MySQL:
         Enabled: false
         Username: root
@@ -59,7 +61,5 @@
         URL: localhost
         Port: 3306
         Prefix: fd
-      Debug:
-        Enabled: false  //Use debug mode to output more info to the console if you're having problems.
       Metrics:
         Enabled: true  //Collects information about who uses the plugin and such
