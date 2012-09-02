@@ -2,9 +2,9 @@
 
 It's quite simple really.  
 
-**For normal admin messages, give the players you want to MONITOR the permission `fd.monitor`**
+**Give the players you want to MONITOR the permission `fd.monitor`**
 
-**For the players you want to RECEIVE admin messages, give them the permission `fd.admin`**
+**Give the players you want to RECEIVE admin messages the permission `fd.admin`**
 
 Now that the permissions are set up, lets have a look and see what blocks you're watching.  
 
