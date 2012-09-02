@@ -1,4 +1,4 @@
-##Setting up permissions
+##First and foremost, setting up permissions
 
 It's quite simple really.  
 
