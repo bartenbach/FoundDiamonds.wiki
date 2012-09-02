@@ -1,4 +1,4 @@
-##Setting up admin messages or light level monitoring
+##Setting up permissions
 
 It's quite simple really.  
 
