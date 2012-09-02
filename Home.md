@@ -22,3 +22,5 @@
 * [Permissions](https://github.com/SeeD419/FoundDiamonds/wiki/Permissions)
 
 * [Configuration File](https://github.com/SeeD419/FoundDiamonds/wiki/Configuration-File)
+
+* [Setting up admin messages and/or light level monitoring](https://github.com/SeeD419/FoundDiamonds/wiki/Setting-up-Admin-Light-Messages)
