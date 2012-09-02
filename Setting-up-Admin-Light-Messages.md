@@ -8,7 +8,7 @@ It's quite simple really.
 
 Now that the permissions are set up, lets have a look and see what blocks you're watching.  
 
-In game, execute `/fd light list` and `/fd admin list`.  This shows the blocks you're monitoring for players with the fd.monitor permission.  
+In game, execute `/fd light list` and `/fd admin list`.  This shows the blocks you're monitoring for players with the `fd.monitor` permission.  
 
 Note that these lists are empty by default, because I have no idea what blocks you want to monitor.
 
