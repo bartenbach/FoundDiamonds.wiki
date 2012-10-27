@@ -41,7 +41,7 @@
       Broadcasts:
         Broadcasted Blocks:
         Options:
-          Message: "@Player@ found @Number@ @BlockName@"  //@Prefix@ can be used for the [FD] prefix
+          Message: "@Player@ found @Number@ @BlockName@"  //@Prefix@ can be used for the [FD] prefix, @LightLevel@ will show the light level a block was broken at, and @LightPercent@ will show the light level a block was broken at in a percentage.
           Use player nicknames: true
           Use classic ore colors for ores: true  //Only set this to false if you are using custom color formatting and don't want the ore colors to be different
       Logging: //These options affect what's logged in log.txt
