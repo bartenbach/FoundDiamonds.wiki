@@ -17,10 +17,10 @@
 * **Ability to change the configuration on the go with /fd toggle**
 
 ##Pages
-* [Commands](https://github.com/SeeD419/FoundDiamonds/wiki/Commands)
+* [Commands](https://github.com/proxa/FoundDiamonds/wiki/Commands)
 
-* [Permissions](https://github.com/SeeD419/FoundDiamonds/wiki/Permissions)
+* [Permissions](https://github.com/proxa/FoundDiamonds/wiki/Permissions)
 
-* [Configuration File](https://github.com/SeeD419/FoundDiamonds/wiki/Configuration-File)
+* [Configuration File](https://github.com/proxa/FoundDiamonds/wiki/Configuration-File)
 
-* [Setting up admin messages and/or light level monitoring](https://github.com/SeeD419/FoundDiamonds/wiki/Setting-up-Admin-Light-Messages)
+* [Setting up admin messages and/or light level monitoring](https://github.com/proxa/FoundDiamonds/wiki/Setting-up-Admin-Light-Messages)
