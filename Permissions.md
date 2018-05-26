@@ -1,6 +1,15 @@
-###Supports PermissionsBukkit, GroupManager, PEX, and bpermissions.
+### Supports PermissionsBukkit, GroupManager, PEX, and bpermissions.
 
+## Quick Start guide
+* **Admin** `fd.*` or OP *This gives the admins access to all commands without restriction*
 
+* **Mod** `fd.trap, fd.admin` *Lets moderators set traps, and see admin messages*
+
+* **Default/Vip** `fd.broadcast, fd.monitor` *Shows Vip players broadcasts, and monitors their light levels to prevent cheating*
+
+(This assumes group inheritance)
+
+## The Nitty Gritty
 * **fd.*                   - Gives access to all FD commands**
     * **fd.broadcast - Sends broadcast to players with this permission**
     * **fd.admin - Allows players to see admin messages**
@@ -24,11 +33,3 @@
         * **fd.manage.toggle       - Allows users to change the configuration file in game**
         * **fd.manage.world        - Allows edit FD enabled worlds in game**
 
-##More information than you needed?  Here's a simple suggested permissions setup:
-* **Admin** `fd.*` or OP *This gives the admins access to all commands without restriction*
-
-* **Mod** `fd.trap, fd.admin` *Lets moderators set traps, and see admin messages*
-
-* **Vip** `fd.broadcast, fd.monitor` *Shows Vip players broadcasts, and monitors their light levels to prevent cheating*
-
-(This assumes group inheritance)
