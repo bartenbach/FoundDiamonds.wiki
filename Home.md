@@ -3,9 +3,6 @@
 
 --------------
 
-### Web page: [@dev.bukkit.org](http://dev.bukkit.org/server-mods/founddiamonds/)
-
-
 ## Features
 * **Broadcasts when players find certain blocks**
 * **Award players when a someone finds diamonds**
