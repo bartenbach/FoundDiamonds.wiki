@@ -3,10 +3,10 @@
 
 --------------
 
-###Web page: [@dev.bukkit.org](http://dev.bukkit.org/server-mods/founddiamonds/)
+### Web page: [@dev.bukkit.org](http://dev.bukkit.org/server-mods/founddiamonds/)
 
 
-##Features
+## Features
 * **Broadcasts when players find certain blocks**
 * **Award players when a someone finds diamonds**
 * **Ability to set traps to catch potential x-ray users or griefers**
@@ -16,7 +16,7 @@
 * **Ability to disable players from mining blocks below a configurable light level.**
 * **Ability to change the configuration on the go with /fd toggle**
 
-##Pages
+## Pages
 * [Commands](https://github.com/proxa/FoundDiamonds/wiki/Commands)
 
 * [Permissions](https://github.com/proxa/FoundDiamonds/wiki/Permissions)
