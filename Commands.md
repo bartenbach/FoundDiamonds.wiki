@@ -3,8 +3,6 @@
 
 --------------
 
-### Old Bukkit Forum thread: [@bukkit.org]()
-
     /fd              - Shows the main menu
     /fd admin        - Manage admin message blocks
     /fd bc           - Manage broadcasted blocks
