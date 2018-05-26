@@ -9,7 +9,7 @@
 
 (This assumes group inheritance)
 
-## The Nitty Gritty
+## Advanced Configuration
 * **fd.*                   - Gives access to all FD commands**
     * **fd.broadcast - Sends broadcast to players with this permission**
     * **fd.admin - Allows players to see admin messages**
