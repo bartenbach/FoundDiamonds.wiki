@@ -3,7 +3,7 @@
 
 --------------
 
-### Forum thread: [@bukkit.org]()
+### Old Bukkit Forum thread: [@bukkit.org]()
 
     /fd              - Shows the main menu
     /fd admin        - Manage admin message blocks
