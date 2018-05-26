@@ -23,7 +23,7 @@ AIR, STONE, GRASS, DIRT, COBBLESTONE, WOOD, SAPLING, BEDROCK, WATER, STATIONARY 
 
 **See https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html for more**
 
-## Examples
+## Example Commands
 
 ### Start broadcasting obsidian in pink 
 `/fd bc add obsidian,pink`
